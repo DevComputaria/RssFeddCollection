@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	>
+	<title type="text">Schneier on Security</title>
+	<subtitle type="text"></subtitle>
+
+	<updated>2026-12-08T02:44:33Z</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
+	<id>https://www.schneier.com/feed/atom/</id>
+	<link rel="self" type="application/atom+xml" href="https://www.schneier.com/feed/atom/" />
+
+	
+<icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
+	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Privacy Violations in LLMs]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" />
+
+		<id>https://www.schneier.com/?p=73055</id>
+		<updated>2026-12-07T12:03:26Z</updated>
+		<published>2026-12-07T12:03:20Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="leaks" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="privacy" /><category scheme="https://www.schneier.com/" term="supply chain" />
+		<summary type="html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:</p>
+<ul>
+<li>Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
+<li>Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
+<li>Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.</ul>
+</blockquote>
+<p>Details at the link.</p>
+<p>News <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/">article</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html#comments" thr:count="13" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html/feed/atom/" thr:count="13" />
+			<thr:total>13</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: Giant Squid in Newfoundland]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html" />
+
+		<id>https://www.schneier.com/?p=72977</id>
+		<updated>2026-12-04T22:03:25Z</updated>
+		<published>2026-12-04T22:03:12Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>The two have an <a href="https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615">interesting history</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html"><![CDATA[<p>The two have an <a href="https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615">interesting history</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="14" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="14" />
+			<thr:total>14</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Detecting Police Cars Using Wi-Fi and Bluetooth]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html" />
+
+		<id>https://www.schneier.com/?p=73052</id>
+		<updated>2026-12-04T12:02:54Z</updated>
+		<published>2026-12-04T12:02:30Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="Android" /><category scheme="https://www.schneier.com/" term="Bluetooth" /><category scheme="https://www.schneier.com/" term="cars" /><category scheme="https://www.schneier.com/" term="police" /><category scheme="https://www.schneier.com/" term="Wi-Fi" />
+		<summary type="html"><![CDATA[<p>SØPHIA is an Android app that <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">detects</a> undercover police cars by their electromagnetic broadcasting:</p>
+<blockquote><p>More details from the dev:</p>
+<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>
+<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>
+<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html"><![CDATA[<p>SØPHIA is an Android app that <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">detects</a> undercover police cars by their electromagnetic broadcasting:</p>
+<blockquote><p>More details from the dev:</p>
+<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>
+<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>
+<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html#comments" thr:count="9" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html/feed/atom/" thr:count="9" />
+			<thr:total>9</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[NSA Urging Rapid Transition to Post-Quantum Cryptography]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" />
+
+		<id>https://www.schneier.com/?p=73093</id>
+		<updated>2026-12-03T17:10:39Z</updated>
+		<published>2026-12-03T12:25:37Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptography" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="NSA" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p>The NSA just published a <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>
+<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"><![CDATA[<p>The NSA just published a <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>
+<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available.</p></blockquote>
+<p>This surprised me. The post-quantum algorithms we have are all relatively new, and therefore far less cryptographically studied. That implies that they are more vulnerable to AI cryptanalysis, and not safer alternatives.</p>
+<p>I think the answer is in <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">another</a> NSA release, talking about what to prioritize:</p>
+<blockquote><p>Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).</p></blockquote>
+<p>This implies a break to elliptic curve systems. Almost certainly not a break that exposes operational systems, but one that significantly weakens the current parameters. (Remember that cryptographers have very different definitions of &#8220;broken&#8221; than regular people do. We think an algorithm is broken is if it weaker than expected, not if it can expose operational systems.)</p>
+<p>Some <a href="https://words.filippo.io/nsa-advisory/">commentary</a>:</p>
+<blockquote><p>They are <i>explicitly</i> calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications). This implicates X25519/Curve25519/Ed25519 along with P-256.</p>
+<p>They are not calling out RSA.</p>
+<p>&#8220;DSA&#8221; and &#8220;deprecated Diffie-Hellman groups&#8221; mean finite field DSA and DH, which you already should not be doing and that are essentially gone from the TLS, WebPKI, and SSH ecosystems.</p>
+<p>&#8220;Pairing-based cryptography&#8221; is preponderantly done over curves with ~256-bit prime subgroup order, so it&#8217;s another hint we lost 256-bit ECC specifically. (Don&#8217;t be confused by BLS12-381&#8217;s name, its group order is 255 bits.)</p>
+<blockquote><p>If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications.</p></blockquote>
+<p>The NSA wants you to move to PQC i<i>n such a rush</i> that it&#8217;s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it&#8217;s the most widely available solution.</p></blockquote>
+<p>Something&#8217;s going to drop.</p>
+<p>EDITED TO ADD: <a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption">News <a href="https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html">articles</a>.</p>
+<p>CISA released a <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">statement</a> that tries to dial back any panic:</p>
+<blockquote><p>Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.</p></blockquote>
+<p>There&#8217;s also a short <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">joint statement</a> from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:</p>
+<blockquote><p>We strongly support the <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">guidance issued?</a> by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.</p></blockquote>
+<p>I don&#8217;t think the <a href="https://x.com/eastdakota/status/2128329678633287903">panicked</a> <a href="https://www.forbes.com/sites/barrycollins/2026/12/03/panic-dont-panic-big-techs-mixed-messaging-on-cryptography-crisis/">statements</a> are warranted, but this seems real and important. The NSA does not make these sorts of statements lightly.</p>
+<p>EDITED TO ADD: OpenAI is telling its AI researchers to <a href="https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math">stop</a> <a href="https://archive.ph/NgmHY">doing</a> cryptography. That&#8217;ll help for a few months, until the open-source models catch up in capabilities.</p>
+<p>EDITED TO ADD: I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of &#8220;broken&#8221; than normal people do.) I don&#8217;t know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="74" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="74" />
+			<thr:total>74</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[UK Forced to Admit it Served Apple with a Secret Decryption Order]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html" />
+
+		<id>https://www.schneier.com/?p=73049</id>
+		<updated>2026-12-03T12:08:45Z</updated>
+		<published>2026-12-03T12:07:51Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="Apple" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="secrecy" /><category scheme="https://www.schneier.com/" term="UK" />
+		<summary type="html"><![CDATA[<p>We all kind of knew this, but the UK government has been <a href="https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/">forced</a> to admit it:</p>
+<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href="https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com">Technical Capability Notice</a> (TCN). These are secret orders issued under Section 253 of the <a href="https://www.legislation.gov.uk/ukpga/2016/25/contents?ref=macanorak.com">Investigatory Powers Act 2016</a>, which gives the UK government powers to require technology companies to make changes to their services to facilitate the exercise of investigatory powers. Today, the <a href="https://www.gov.uk/government/organisations/investigatory-powers-tribunal?ref=macanorak.com">Investigatory Powers Tribunal</a> has ruled that the UK government ...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html"><![CDATA[<p>We all kind of knew this, but the UK government has been <a href="https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/">forced</a> to admit it:</p>
+<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href="https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com">Technical Capability Notice</a> (TCN). These are secret orders issued under Section 253 of the <a href="https://www.legislation.gov.uk/ukpga/2016/25/contents?ref=macanorak.com">Investigatory Powers Act 2016</a>, which gives the UK government powers to require technology companies to make changes to their services to facilitate the exercise of investigatory powers. Today, the <a href="https://www.gov.uk/government/organisations/investigatory-powers-tribunal?ref=macanorak.com">Investigatory Powers Tribunal</a> has ruled that the UK government <em>must acknowledge that it issued Apple with such a notice</em>.</p>
+<p>This is a big deal. Whilst it doesn&#8217;t mean we suddenly know everything the UK government wants Apple to do, the government&#8217;s attempt to keep even the existence of the order secret has now suffered a major defeat.</p></blockquote>
+<p>This is why Apple stopped providing its Advanced Data Protection capability in the UK.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html#comments" thr:count="8" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html/feed/atom/" thr:count="8" />
+			<thr:total>8</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Location Detection Using Quantum Mechanics]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html" />
+
+		<id>https://www.schneier.com/?p=73047</id>
+		<updated>2026-12-02T12:05:09Z</updated>
+		<published>2026-12-02T12:04:37Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="geolocation" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
+<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
+<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained.</p>
+<p>The prover uses the bits to determine how to measure the photon and send back their results. If the result comes back within the expected time window imposed by the speed of light, and the statistical correlations look consistent, then the verifiers know the prover isn&#8217;t lying about their location.</p>
+<p>&#8220;This protocol is a bit like a quantum version of sonar or radar,&#8221; Shalm said. &#8220;Just like dolphins use the round-trip time of sound to map out their environment and judge distance, we use the timing of signals to locate where the quantum measurement took place.&#8221;</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html#comments" thr:count="5" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html/feed/atom/" thr:count="5" />
+			<thr:total>5</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[A Three-Point Plan for AI Regulation]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html" />
+
+		<id>https://www.schneier.com/?p=73040</id>
+		<updated>2026-12-01T12:02:56Z</updated>
+		<published>2026-12-01T12:02:04Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="laws" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="regulation" />
+		<summary type="html"><![CDATA[<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan">The Guardian</a>.</em></p>
+<p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t presented a compelling plan around AI.</p>
+<p>This is important, because AI isn&#8217;t just a political issue in itself: it&#8217;s also a primary force behind both the <a href="https://www.theguardian.com/technology/2026/nov/06/ai-disruption-job-quitting">economic disruption</a> and <a href="https://futurism.com/future-society/ai-billionaires-elections-backfiring">political corruption</a> that drove so many voters to the polls.</p>
+<p>As AI companies and their boosters tossed around <a href="https://www.theguardian.com/us-news/ng-interactive/2026/oct/31/elon-musk-midterms-spending-visualized">hundreds...</a></p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"><![CDATA[<p><em>This essay was written with Nathan E. Sanders, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan">The Guardian</a>.</em></p>
+<p>This month&#8217;s elections demonstrated the American public&#8217;s urgent demand for change. But they also revealed a glaring problem for the Democrats&#8217; policy agenda: they haven&#8217;t presented a compelling plan around AI.</p>
+<p>This is important, because AI isn&#8217;t just a political issue in itself: it&#8217;s also a primary force behind both the <a href="https://www.theguardian.com/technology/2026/nov/06/ai-disruption-job-quitting">economic disruption</a> and <a href="https://futurism.com/future-society/ai-billionaires-elections-backfiring">political corruption</a> that drove so many voters to the polls.</p>
+<p>As AI companies and their boosters tossed around <a href="https://www.theguardian.com/us-news/ng-interactive/2026/oct/31/elon-musk-midterms-spending-visualized">hundreds</a> <a href="https://www.politico.com/news/magazine/2026/11/06/ai-big-tech-2026-midterms-anthropic-openai-01152312">of millions</a> of dollars in the 2026 elections, and the Trump administration <a href="https://futurism.com/artificial-intelligence/tech-companies-danger-trump">lined up</a> unequivocally alongside industry oligarchs, Democratic leaders have so far done more <a href="https://www.axios.com/2026/08/23/2028-democrats-ai-bernie-sanders">dodging</a> than leading on the issue. Despite the massive overall shift towards the Democratic party, voters emerged from the election <a href="https://www.nbcnews.com/politics/2026-election/exit-poll-trump-midterms-voters-economy-disapproval-rcna607045">split</a> on which party would best help control this technology.</p>
+<p>Yet the public has been quite clear that they want government to take action. As an October <a href="https://www.reuters.com/world/most-us-voters-say-trump-congress-dont-take-ai-risks-seriously-reutersipsos-poll-2026-10-07/">survey</a> shows, 84% of voters say AI threatens American workers, and 57% say the Trump administration has not taken AI risks seriously enough or at all. Eighty per cent of Democrats and 61% of Republicans want stricter AI regulation. This is one of the rare, emotional issues that <a href="https://www.nytimes.com/2026/05/01/us/politics/liberals-conservatives-data-centers.html">crosses</a> party lines.</p>
+<p>Some politicians have channeled that anger. The Democratic senators-elect Sherrod Brown in Ohio, James Talarico in Texas, Troy Jackson in Maine and Abdul El-Sayed in Michigan all ran&#8212;and won&#8212;against <a href="https://time.com/article/2026/11/04/midterm-elections-results-ai-industry-data-centers/">giveaways</a> to tech billionaires and on an undercurrent of backlash against AI.</p>
+<p>Among other proposals, the Vermont senator Bernie Sanders has advocated that the government <a href="https://www.sanders.senate.gov/press-releases/news-sanders-introduces-legislation-to-create-7-trillion-ai-sovereign-wealth-fund/">acquire</a> shares of AI companies, the California representative Ro Khanna has called to give <a href="https://fedscoop.com/ro-khanna-ai-wealth-distribution-company-boards/">workers</a> a say in AI use in their workplaces, and the New York governor, Kathy Hochul, has signed <a href="https://www.governor.ny.gov/news/governor-hochul-signs-legislation-expanding-historic-empire-ai-consortium-and-establishing">safeguards</a> for consumers using AI companions into law.</p>
+<p>But there are other critical aspects of AI that have not yet made it on to the public agenda, where political leaders should be putting forward powerful ideas.</p>
+<p>These include addressing the staggering inequality driven by the growing wealth of big tech, ensuring fair and universal access to this technology as it becomes increasingly embedded in life and work, and protecting consumers and workers from the exploitative uses of AI.</p>
+<p>To be successful in the 2028 presidential campaign, Democrats must align around an AI policy agenda that shows they are willing to fight for the change voters are demanding.</p>
+<p>The congressional caucus must walk into the Capitol in January prepared to take immediate legislative action on this agenda, showing they can channel the wishes of the public and set aside the self-interested demands of AI billionaires. That includes rejecting their <a href="https://issueone.org/press/reeling-from-major-lawsuit-losses-big-tech-injects-huge-sums-into-influence-operations/">campaign funds</a> and barring Congress members from <a href="https://www.brennancenter.org/our-work/research-reports/congressional-stock-trading-explained">stock trading</a>. And they should coordinate action across the statehouses they control, as well as those they do not.</p>
+<p>In <a href="https://mitpress.mit.edu/9780262049948/rewiring-democracy/">our book</a> Rewiring Democracy, we studied examples from around the world of how AI will affect democratic politics. Following this month&#8217;s election, the path forward for US AI policy&#8212;and its intersections with broader economic and social policy&#8212;is clearer than ever.</p>
+<p>We need to make AI work for the American public, not the tech oligarchs.</p>
+<p>We propose a policy platform with three planks: curbing the power of big tech, building AI that works for everyone, and putting people in charge of where the technology is used.</p>
+<p>The first plank is restraining the big tech companies that Trump has <a href="https://www.theguardian.com/technology/2026/oct/05/trump-power-ai-techscape">cozied up</a> to. Today, a few trillion-dollar corporations are rigging the tech ecosystem&#8212;really, the country&#8217;s entire economy&#8212;for their own benefit, generating wealth from models trained on our knowledge, our grid, our land, and our air and water, while forcing the costs of their harmful practices on to the rest of us. We need to rein in their power and make them pay the costs of the problems they create for society.</p>
+<p>Like so many voters, we would start with data centers. We would match and extend <a href="https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment">Massachusetts</a>&#8216; policy preventing companies from foisting pollution and price spikes on data center host communities. We would require data center developers to match their power consumption with new clean energy, and install energy storage systems to compensate for their strain on the energy grid.</p>
+<p>But we also can learn from the UK&#8217;s <a href="https://www.theguardian.com/uk-news/2026/nov/07/lanarkshire-ai-datacentre-datavita-chapelhall-national-grid-renewable-energy">experience</a>, after a data center developer secured more than £200m of public guarantees for a project before backtracking on promises to use renewable energy.</p>
+<p>The challenge is to ensure local control, while defending towns against developers with nation-state-like coffers. Congress should go beyond Massachusetts&#8217; policy and insist that states receiving federal energy and economic grants require their cities to execute transparent, binding and enforceable agreements with data center developers. These agreements would need to meet a minimum standard of annual payments per megawatt-hour of energy consumption that accounts proportionately for local infrastructure impacts.</p>
+<p>We would not stop with data centers. Borrowing from Senator <a href="https://www.warren.senate.gov/newsroom/press-releases/warren-for-time-tax-ai-and-invest-in-people/">Elizabeth Warren</a>, we would seek big, structural change, particularly to the incentives that give corporations tax benefits for replacing people with machines.</p>
+<p>We would levy an excise tax on the energy used by large AI data centers, a simple mechanism to force those profiting from the &#8220;hyperscaling&#8221; of AI to internalize its true costs. We would direct the funds recovered from the tax to a counterbalancing reduction in payroll taxes and to support unemployment insurance, so that private investment in AI always translates to public investment in people.</p>
+<p>There are other structural changes the party might also consider, such as the <a href="https://www.nytimes.com/2026/06/01/opinion/artificial-intelligence-bernie-sanders.html">sovereign wealth fund</a> proposed by Sanders or the <a href="https://www.statesman.com/news/politics/state/article/james-talarico-calls-ai-dividends-help-22377208.php">AI dividend</a> proposed by Talarico. We <a href="https://www.theguardian.com/commentisfree/2026/jun/08/bernie-sanders-ai-sovereign-wealth-fund-plan">urge</a> inclusion of a mechanism like the excise tax because it shifts incentives, forcing AI providers to pay all of the costs for truly advantageous uses and discouraging frivolous ones.</p>
+<p>We would also bar companies from <a href="https://time.com/7322418/chat-gpt-open-ai-nvidia-tech-monopoly/">consolidating</a> control of the full AI stack across chips, compute infrastructure and model development and strengthen SEC <a href="https://news.bloombergtax.com/financial-accounting/relationships-among-ai-companies-suppliers-draw-sec-scrutiny">scrutiny</a> of AI companies&#8217; business transactions and accounting. These steps would mitigate anti-competitive behavior and end the <a href="https://theconversation.com/whos-paying-whom-the-circular-money-machine-behind-the-ai-boom-or-bubble-293938">circular investment</a> that threatens to inflate a <a href="https://www.theguardian.com/technology/2026/nov/06/us-tech-stock-ai-bubble-bursting-market-meltdown-explainer">bubble</a> that could lead to a catastrophic market crash.</p>
+<p>The second plank is building AI that benefits everyone, not just the barons of the industry. AI should operate like a public utility&#8212;a regulated service built and operated for the public benefit&#8212;and not an extractive product foisted upon consumers by unaccountable corporations for the benefit of their owners.</p>
+<p>This starts with providing a public alternative to corporate AI: <a href="https://publicai.network">public AI</a> models that are developed transparently under democratic oversight and control. These models must follow ethical guidelines such as compensating content creators for training data and strictly comply with regulations.</p>
+<p>Most importantly, models developed by public agencies would be incentivized to create public good instead of private profit. Public AI would not replace for-profit AI, but provide an alternative for consumers and enterprises wary of big tech, and set a competitive baseline for corporate models.</p>
+<p>Building AI in that mold might sound like a pipe dream, but countries such as <a href="https://www.democracyrenovator.com/p/rewiring-democracy-now-switzerland">Switzerland</a> and <a href="https://alia.gob.es/eng">Spain</a> are doing it already. Congress should invest in a permanent <a href="https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-young-rounds-booker-reintroduce-bipartisan-legislation-to-expand-access-to-artificial-intelligence-research">federal AI research</a> program, as a bipartisan coalition including the New Mexico senator Martin Heinrich and New Jersey senator Cory Booker have proposed, to lead this effort.</p>
+<p>Public AI should include guaranteeing public access to AI services. <a href="https://thenextweb.com/news/south-korea-free-ai-chatbot-all-citizens-domestic-models">South Korea</a> is doing this at scale today, offering free universal AI access to its 52 million residents. The US could do it differently, borrowing from the history of New Deal programs such as the <a href="https://www.richmondfed.org/publications/research/econ_focus/2020/q1/economic_history">Rural Electrification Act</a>, which provided federal low-interest loans to non-profit, member-owned cooperatives to build local infrastructure.</p>
+<p>The data centers that power US AI don&#8217;t have to be behemoths owned and operated by big tech companies to maximize shareholder value. They could be small, local facilities owned and operated cooperatively by the communities they serve to benefit their neighbors.</p>
+<p>The third plank is giving voters and workers power over where and how AI is used.</p>
+<p>Voters say by nearly a seven-to-one ratio that companies developing or deploying AI should be <a href="https://theaipi.org/poll-shows-voters-oppose-open-sourcing-ai-models-support-regulatory-representation-on-boards-and-say-ai-risks-outweigh-benefits-2/">liable</a> for the harms of their products, and yet Congress has not established that accountability. This is yet another kind of corporate <a href="https://www.theguardian.com/commentisfree/2026/jun/24/ai-errors-companies-responsibility">handout</a>: why hire human writers, lawyers or doctors when AIs are not only cheaper, but they also absolve employers whenever they make a mistake?</p>
+<p>Here&#8217;s how it should work: Congress should curtail the power of corporate owners to use AI to exploit, and expand the power of workers to exercise control over how AI is used against them.</p>
+<p>Congress should mandate that AI use be disclosed, where appropriate. There should be strict guardrails on the use of AI in <a href="https://www.markey.senate.gov/news/press-releases/sen-markey-rep-clarke-reintroduce-ai-civil-rights-act-to-eliminate-ai-discrimination-and-enact-guardrails-on-use-of-algorithms-in-decisions-impacting-peoples-rights-civil-liberties-livelihoods">decision-making</a> in contexts implicating human rights and civil liberties to prevent algorithmic discrimination. There should be clear rules surrounding AI&#8217;s use in lethal military applications and <a href="https://www.schneier.com/wp-content/uploads/2026/01/Schneier-AI-and-Spying.pdf">surveillance</a>, whether by marketers or police forces.</p>
+<p>Warren has proposed the <a href="https://www.warren.senate.gov/newsroom/press-releases/warren-renews-fight-for-economic-growth-that-benefits-workers">Accountable Capitalism Act</a>, which would give workers at least a 40% share of the largest corporations&#8217; board seats so they can exercise some control over corporate decision making, including around political spending and use of AI.</p>
+<p>We prefer this broad-based &#8220;codetermination&#8221; reform to El-Sayed&#8217;s <a href="https://abdulforsenate.com/2026/10/ai-under-control/">proposal</a> aimed solely at AI companies, since most large corporations now use AI in their business operations, and it matches longstanding practice in some <a href="https://corpgov.law.harvard.edu/2021/06/29/what-does-codetermination-do/">European</a> countries such as Germany.</p>
+<p>There are myriad details to be decided in redistributing power over how and where AI is used. We&#8217;re likely to get only some of them right and, even then, the shifting capability of the technology and circumstances of its use will cast doubt on those choices over time. That&#8217;s to be expected.</p>
+<p>The immediate imperative is to put in place a regulatory framework for governing the use of AI that acts as a solid, federal regulatory floor that can be tweaked and built upon over time.</p>
+<p>Since Americans don&#8217;t <a href="https://www.citizen.org/wp-content/uploads/AI-Polling-Memo_4.2026.pdf">trust</a> the Trump administration or tech executives to carry out this enforcement, Congress should pass legislation to create the regulatory framework. It could base legislation on the framework already adopted in <a href="https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/">California</a>, and plan to review it and add specificity at least annually. Part of the initial action must be <a href="https://ash.harvard.edu/articles/whos-accountable-for-ai-usage-in-digital-campaign-ads-right-now-no-one/">clarifying</a> the boundaries between where each federal regulatory agency acts, and strengthening their authorities and enforcement budgets.</p>
+<p>There are great debates to be had about each of the policy proposals we&#8217;ve put forward, and true urgency to have them. The Trump administration has made clear what the alternative path is: an administration &#8220;<a href="https://truthsocial.com/@realDonaldTrump/posts/117569389226840480">100% in favor</a>&#8221; of &#8220;<a href="https://time.com/article/2026/10/23/why-trump-s-rebrand-of-artificial-intelligence-to-super-intelligent-matters/">super intelligence</a>&#8220;, promoting &#8220;<a href="https://www.npr.org/2026/09/30/nx-s1-5985699/trump-self-police-ai-development">self-policing</a>&#8221; by AI companies while <a href="https://apnews.com/article/trump-artificial-intelligence-chatbots-ai-23a0e44ab05402ddfe9cdfd0bffa0ade">blocking</a> state efforts to regulate the technology and giving corrupt <a href="https://www.propublica.org/article/burgum-public-land-data-centers-investments">handouts</a> to the corporations benefiting from it.</p>
+<p>It&#8217;s all <a href="https://www.bbc.com/news/articles/c6gqdgg8w59xo">justified</a> through the lens of an arms race with China, despite the administration subverting <a href="https://www.nytimes.com/2026/11/07/business/economy/nvidia-chips-chinese-firms.html">sanctions</a> to sell chips to Chinese firms and ignoring Chinese <a href="https://www.nytimes.com/2026/11/08/us/politics/rubio-nvidia-ceo-chinese-spy.html">espionage</a> targeting Trump&#8217;s industry allies.</p>
+<p>Is any of this politically realistic? It seems more politically advantageous for Democrats to be seen trying than to give up without a fight.</p>
+<p>If Trump stays true to his <a href="https://www.independent.co.uk/news/world/americas/us-politics/trump-midterms-defeat-congress-republicans-b3081091.html">promise</a> to block Democrats&#8217; legislative action, they should stand prepared to work with Republican members to overcome those vetoes. Republican AI defectors such as Governor <a href="https://www.politico.com/news/2025/12/27/we-have-to-reject-that-with-every-fiber-of-our-being-desantis-emerges-as-a-chief-ai-skeptic-00704333">Ron DeSantis</a> and Senator <a href="https://www.politico.com/news/2026/10/02/hawley-tests-trumps-hands-off-approach-to-ai-01104288">Josh Hawley</a> suggest this is possible.</p>
+<p>Where Democrats cannot work with Republicans, they should jump at the opportunity to draw a contrast for voters. The party needs to go into 2028 with a positive vision, one that could lead to more and more enduring change.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html#comments" thr:count="16" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html/feed/atom/" thr:count="16" />
+			<thr:total>16</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Will AI Break Cryptography This Week?]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html" />
+
+		<id>https://www.schneier.com/?p=73069</id>
+		<updated>2026-12-08T02:44:33Z</updated>
+		<published>2026-11-30T17:45:16Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" />
+		<summary type="html"><![CDATA[<p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
+<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography.</p>
+<p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
+<p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html"><![CDATA[<p><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">Rumors</a> <a href="https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/">are</a> <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">swirling</a> <a href="https://science.slashdot.org/story/26/11/29/0446218/as-ai-solves-more-math-problems-experts-wonder-if-ai-labs-are-sitting-on-cryptography-related-findings">about</a> some cryptanalytic breakthrough from one of the AI frontier models.</p>
+<p>Meanwhile, the newly formed <a href="https://cirg.org/">Cryptography Incident Review Group</a> (CIRG) will <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">review</a> any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography.</p>
+<p>I have no inside knowledge&#8212;annoyingly!&#8212;but here are my thoughts:</p>
+<p>One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms.</p>
+<p>Two, public-key algorithms are more vulnerable than symmetric algorithms: block and stream ciphers, hash functions. Former Bletchly Park cryptanalyst Ian Cassells once said that &#8220;cryptography is a mixture of mathematics and muddle, and without the muddle the mathematics can be used against you.&#8221; Public-key cryptography has a much higher math-to-muddle ratio&#8212;making those algorithms easier targets for superhuman mathematical research techniques.</p>
+<p>Three: Of those, the new post-quantum lattice-based algorithms are easier targets than algorithms that have been around since the 1970s like RSA and Diffie-Hellman. The security of lattice systems is still a relatively new field of study, unlike factoring and the discrete log problem. Elliptic curve systems are somewhere in the middle.</p>
+<p>Moxie Marlinspike has a good <a href="https://x.com/moxie/status/2127124315019903338?a=8Yk8Ky9sOGhXHAeOQQE&amp;s=20">commentary</a> about why he thinks factoring is not suddenly about to become easy:</p>
+<blockquote><p>I think this is one of the major things that is changing with LLMs. LLMs can draw on knowledge across more specialties than any individual human, so it is possible for LLMs to connect different areas of understanding in order to yield new results. While I am very much not a mathematician, my sense is that this is a part of what is happening with new AI math results: connecting ideas across several previously-specialized areas of math to develop new constructions.</p>
+<p>Factoring, however, presents a different research environment. Its basic challenge (recovering the prime factors of a large composite number) is extremely simple to state and very widely understood. It has attracted attention for centuries, and its importance to cryptography has highlighted the incentive to look for shortcuts for decades. To me, this means that it may offer fewer opportunities created by neglected connections between fields, just because it is so much more likely that someone could already conclude &#8220;oh, factoring!&#8221; after an incremental advance in an unrelated specialty.</p></blockquote>
+<p>Four, we&#8217;ve been here before. I wrote <a href="https://www.schneier.com/essays/archives/2018/09/cryptography_after_t.html">this</a> in 2018, in response to fears that quantum computing will break public-key cryptography. The point still stands:</p>
+<blockquote><p>If that happens, we will face a world without strong public-key cryptography. That would be a huge blow to security and would break a lot of stuff we currently do, but we could adapt. In the 1980s, Kerberos was an all-symmetric authentication and encryption system. More recently, the GSM cellular standard does both authentication and key distribution­at scale­with only symmetric cryptography. Yes, those systems have centralized points of trust and failure, but it’s possible to design other systems that use both secret splitting and secret sharing to minimize that risk. (Imagine that a pair of communicants get a piece of their session key from each of five different key servers.) The ubiquity of communications also makes things easier today. We can use out-of-band protocols where, for example, your phone helps you create a key for your computer. We can use in-person registration for added security, maybe at the store where you buy your smartphone or initialize your Internet service. Advances in hardware may also help to secure keys in this world. I’m not trying to design anything here, only to point out that there are many design possibilities. We know that cryptography is all about trust, and we have a lot more techniques to manage trust than we did in the early years of the Internet. Some important properties like forward secrecy will be blunted and far more complex, but as long as symmetric cryptography still works, we’ll still have security.</p>
+<p>[&#8230;]</p>
+<p>While there are several mathematical theories that underpin the one-wayness we use in cryptography, proving the validity of those theories is in fact one of the great open problems in computer science. Just as it is possible for a smart cryptographer to find a new trick that makes it easier to break a particular algorithm, we might imagine aliens with sufficient mathematical theory to break all encryption algorithms. To us, today, this is ridiculous. Public-key cryptography is all number theory, and potentially vulnerable to more mathematically inclined aliens. Symmetric cryptography is so much nonlinear muddle, so easy to make more complex, and so easy to increase key length, that this future is unimaginable. Consider an AES variant with a 512-bit block and key size, and 128 rounds. Unless mathematics is fundamentally different than our current understanding, that&#8217;ll be secure until computers are made of something other than matter and occupy something other than space.</p>
+<p>But if the unimaginable happens, that would leave us with cryptography based solely on information theory: one-time pads and their variants. This would be a huge blow to security. One-time pads might be theoretically secure, but in practical terms they are unusable for anything other than specialized niche applications. Today, only crackpots try to build general-use systems based on one-time pads­and cryptographers laugh at them, because they replace algorithm design problems (easy) with key management and physical security problems (much, much harder). In our alien-ridden science-fiction future, we might have nothing else.</p>
+<p>Against these godlike aliens, cryptography will be the only technology we can be sure of. Our nukes might refuse to detonate and our fighter jets might fall out of the sky, but we will still be able to communicate securely using one-time pads. There’s an optimism in that.</p></blockquote>
+<p>EDITED TO ADD: <a href="https://cirgrgrgrgrgrg.org/">This</a> is amusing.</p>
+<p>EDITED TO ADD: <a href="https://x.com/kaepora/status/2127356379153211694?s=46">More</a>:</p>
+<blockquote><p>I&#8217;ve obtained a copy of the cryptanalytic result that Anthropic plans to publish this week.</p>
+<p>Yes, there is a result. Yes, it&#8217;s very significant.</p>
+<p>[&#8230;]</p>
+<p>But yes, there is something behind the rumors, and I truly have no idea where the process of scientific research is heading, as, from what I can see, this deeply remarkable cryptographic result seems to have been entirely discovered by prompting Claude.</p>
+<p>I will say that the result does not concern RSA; I think it&#8217;s okay to defuse that rumor since it was silly to begin with.</p></blockquote>
+<p>EDITED TO ADD: <a href="https://x.com/AndrewCurran_/status/2127127873802911864">More</a> possible info, also pointing at lattice systems:</p>
+<blockquote><p>Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop &#8211; convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on &#8216;Responsible (Non)Disclosure.&#8217; On Day 2 at noon, the schedule listed a thirty-minute panel titled &#8216;Understanding the Anthropic results.&#8217; That line has now been scrubbed and simply reads &#8216;Discussion.&#8217; I will post screenshots below.</p>
+<p>[&#8230;]</p>
+<p>Yesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: &#8216;Forthcoming statement.&#8217; Every single academic organizer, host, and speaker named on the MIT workshop schedule &#8211; 14 of 14 &#8211; is a founding member of this new group.</p></blockquote>
+<p>More evidence&#8212;if you can even call it that&#8212;that this is related to lattice-based cryptosystems, perhaps even the ones that are current NIST standards. This is a good thing; we need a lot more cryptanalysis of those systems.</p>
+<p>The defense here is the same whether we&#8217;re talking about quantum computers, advanced AI mathematicians, or very smart humans: crypto agility. We need systems that are easily able to swap in new cryptographic algorithms. This requirement hasn&#8217;t changed in decades.</p>
+<p>EDITED TO ADD: <i>The Guardian</i> is <a href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers">reporting</a> that Anthropic has a cryptanalytic result against ML-KEM, a lattice-based algorithm that is a NIST post-quantum encryption standard. Also, that the attack requires a quantum computer. We don&#8217;t have one of those in anything but toy versions yet.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html#comments" thr:count="27" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html/feed/atom/" thr:count="27" />
+			<thr:total>27</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Reclaiming AI for the Public Good]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html" />
+
+		<id>https://www.schneier.com/?p=73022</id>
+		<updated>2026-11-30T12:03:55Z</updated>
+		<published>2026-11-30T12:03:29Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="democracy" /><category scheme="https://www.schneier.com/" term="LLM" />
+		<summary type="html"><![CDATA[<p><em>This essay originally appeared as part of a round table discussion in <a href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/">The MIT Press</a>.</em></p>
+<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>
+<p>In 1985, historian Melvin Kranzberg famously wrote that &#34;Technology is neither good nor bad; nor is it neutral.&#34; This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded.</p>
+<p>In my book &#34;<a href="https://mitpress.mit.edu/9780262049948/rewiring-democracy/">Rewiring Democracy...</a></p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html"><![CDATA[<p><em>This essay originally appeared as part of a round table discussion in <a href="https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/">The MIT Press</a>.</em></p>
+<p><strong>How do we ensure AI strengthens human agency and democracy rather than undermining them?</strong></p>
+<p>In 1985, historian Melvin Kranzberg famously wrote that &quot;Technology is neither good nor bad; nor is it neutral.&quot; This is certainly true of AI. It can support human agency. It can also diminish human agency. How much of each comes to pass depends on the affordances of the technology, but mostly on the economic system in which it is embedded.</p>
+<p>In my book &quot;<a href="https://mitpress.mit.edu/9780262049948/rewiring-democracy/">Rewiring Democracy</a>,&quot; my co-author and I discuss many ways AI can support human agency in democracy. It could make it easier for more people to run for office. It could help legislators write laws and reduce their dependency on lobbyists. It could make the government&#8217;s enforcement of regulations fairer and more just. It could streamline the court system, giving people greater access to justice. And it could help people organize, deliberate, and reach consensus on political issues. There are real-world examples of all of these things happening right now in countries all around the world.</p>
+<p>I could write an equally detailed description of how AI could diminish democracy and support authoritarianism. Or how it could empower or disempower people at work, or in other aspects of their lives. These are all choices we as a society can make.</p>
+<p>Or, we can let the massive tech corporations make them for us. Right now, they&#8217;re probably the most important factor in determining how AI is deployed and used in society. And much of what we see as the natural features of AI technologies are choices made by for-profit corporations. That they are obsequious. That they have been trained to provide an answer that will most satisfy the human, rather than the one that is correct, or expresses ignorance, or is least harmful to that human. Even the fact that AI chatbots and agents personify themselves is a design choice made by an organization trying to maximize market share and profit.</p>
+<p>We can build AI systems that augment people rather than replace them, that distribute power rather than concentrate it, and that support human agency rather than diminish it. Some of the ways to do this are already being talked about: making AI companies liable for the effects of their products and services; breaking up tech monopolies; removing external harms from AI by taxing and regulating the industry properly; building public AI as an alternative to corporate AI. But some of this might take us stepping outside the confines of the market system. As long as money controls politics, very little will get done.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html#comments" thr:count="10" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html/feed/atom/" thr:count="10" />
+			<thr:total>10</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: Giant Squid in Newfoundland]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html" />
+
+		<id>https://www.schneier.com/?p=72975</id>
+		<updated>2026-11-27T22:02:20Z</updated>
+		<published>2026-11-27T22:01:25Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>The two have an <a href="https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615">interesting history</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html"><![CDATA[<p>The two have an <a href="https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615">interesting history</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html#comments" thr:count="16" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html/feed/atom/" thr:count="16" />
+			<thr:total>16</thr:total>
+			</entry>
+	</feed>
