@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-US"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	>
+	<title type="text">Schneier on Security</title>
+	<subtitle type="text"></subtitle>
+
+	<updated>2026-12-11T12:04:04Z</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
+	<id>https://www.schneier.com/feed/atom/</id>
+	<link rel="self" type="application/atom+xml" href="https://www.schneier.com/feed/atom/" />
+
+	
+<icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
+	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Stealing Cryptocurrency Using Look-Alike Addresses]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html" />
+
+		<id>https://www.schneier.com/?p=73067</id>
+		<updated>2026-12-11T12:04:04Z</updated>
+		<published>2026-12-11T12:04:04Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="cryptocurrency" /><category scheme="https://www.schneier.com/" term="scams" /><category scheme="https://www.schneier.com/" term="theft" />
+		<summary type="html"><![CDATA[<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money.</p>
+<p>This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&#8217;ve given money to. If I can slip an account that looks almost identical to an account you&#8217;re used to paying, then you might accidentally pay that account instead of the account you intend to pay.</p>
+<p>The way this works in practice is that scammers find accounts that repeatedly send payments to particular wallets&#8212;this is cryptocurrency, remember, so there is no transaction privacy, only anonymity&#8212;and send worthless transactions to potential victims from look-alike accounts, hoping that the victim will make the mistake...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html"><![CDATA[<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money.</p>
+<p>This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&#8217;ve given money to. If I can slip an account that looks almost identical to an account you&#8217;re used to paying, then you might accidentally pay that account instead of the account you intend to pay.</p>
+<p>The way this works in practice is that scammers find accounts that repeatedly send payments to particular wallets&#8212;this is cryptocurrency, remember, so there is no transaction privacy, only anonymity&#8212;and send worthless transactions to potential victims from look-alike accounts, hoping that the victim will make the mistake.</p>
+<p>This scam exploits the fact that addresses are long and unreadable, so people copy them from their own transaction history. The attacker generates an address whose first and last few characters match an address the victim paid before, then sends the victim a worthless transfer from it so the fake appears in their history.</p>
+<p>This is happening. <a href="https://freezecheck.org/research/poisoning-losses-en.html">Here&#8217;s a report</a>.</p>
+<blockquote><p>Key findings:</p>
+<ul>
+<li>At least 89.0 million USDT in under three years. 3,894 payments of 10 USDT or more from 3,833 wallets went to 3,817 look-alike addresses. The counting rules are strict, so this is a lower bound: in a multi-victim TRON case reported publicly in August 2026, 10.2M in stablecoins reached the collection wallet, and the payments that pass these rules account for 1.8M of it.
+<li>Fewer victims, the same money. 2024: 2,155 payments, 33.9M USDT. 2025: 1,247 payments, 27.6M. 2026 through November 10: 449 payments, 26.9M. About five times fewer payments than in 2024 and almost the same sum.
+<li>A few large payments carry the total. The median loss is 3,200 USDT. 165 payments of 100,000 USDT or more make up 55.2M (62%); 9 payments of 1M or more make up 21.0M (24%).
+<li>The largest: 4,500,000 USDT on March 22, 2024, less than a minute after a lure arrived. The same wallet had sent 5M USDT to the real address two minutes earlier.
+<li>Three characters at the start, five at the end. In almost all cases the fake matches the real address in the first 3­4 characters after T and the last 5­7. The most common match, 3 and 5, accounts for 2,077 payments.
+<li>Half the mistakes come within a day. Median time from the last lure to the mistaken payment is about 25 hours; 20% happen within an hour, 49% within a day.
+<li>Many notice right away. In 1,552 cases (23.4M USDT) the victim then sent the same amount to the real address.
+<li>Tether froze none of the 3,817 look-alike addresses that received the money,</ul>
+</blockquote>
+<p>Yet another reason to stay far, far away from cryptocurrencies.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html#comments" thr:count="5" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html/feed/atom/" thr:count="5" />
+			<thr:total>5</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Character.ai Wants to Sell Its Personal Data]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html" />
+
+		<id>https://www.schneier.com/?p=73063</id>
+		<updated>2026-12-10T12:04:26Z</updated>
+		<published>2026-12-10T12:03:43Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="chatbots" /><category scheme="https://www.schneier.com/" term="privacy" />
+		<summary type="html"><![CDATA[<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href="https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>
+<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html"><![CDATA[<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href="https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>
+<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html#comments" thr:count="5" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html/feed/atom/" thr:count="5" />
+			<thr:total>5</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html" />
+
+		<id>https://www.schneier.com/?p=73119</id>
+		<updated>2026-12-09T12:03:33Z</updated>
+		<published>2026-12-09T12:03:32Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security">The Guardian</a>.</em></p>
+<p>It&#8217;s been a crazy week for cryptography and AI.</p>
+<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>
+<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&#8217;ve done it at least twice in the last week...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security">The Guardian</a>.</em></p>
+<p>It&#8217;s been a crazy week for cryptography and AI.</p>
+<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>
+<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&#8217;ve done it at least twice in the last week.</p>
+<p>This sounds alarming, but&#8212;as a cryptographer&#8212;I want you to know that it&#8217;s not. Cryptanalytic advances happen all the time, and cryptographers design algorithms anticipating that computers will get faster and that cryptanalysis will get better, and that exceptionally clever people will spend considerable portions of their lives trying to break them.</p>
+<p>We welcome that, even from AI. Every improvement in cryptanalysis informs how we design the next generation of cryptographic systems. AI is increasing the pace. In response, we need to increase the pace with which we deploy these advances. We know what to do; actually doing it is what&#8217;s hard.</p>
+<p>Cryptographers are a careful bunch. We overengineer our algorithms. And by this, I mean we regularly say things like: &#8220;It&#8217;ll take four times the age of the universe&#8221; for an attacker to reverse this financial transaction. Or: &#8220;It requires more atoms than there are in the universe&#8221; to build a computer that makes an attack feasible. I&#8217;m not exaggerating; these are real safety margins.</p>
+<p>When cryptographers talk about something being broken, we have a rather peculiar definition of the word. It sounds bad, but to us, it&#8217;s not. When someone discovers an attack that, say, requires a computer that&#8217;s only the size of the planet and takes one-tenth the age of the universe, we consider that a significant cryptographic break. It&#8217;s not enabling anyone to read your emails, empty your bank account, or impersonate you on WhatsApp, but it means the mathematics have moved forward&#8212;and we use that knowledge to improve the next algorithms we design.</p>
+<p>An example is Anthropic&#8217;s recent cryptanalytic <a href="https://x.com/AnthropicAI/status/2127538548119339339">result</a> against a lattice-based algorithm.</p>
+<p>Lattice algorithms aren&#8217;t new, but they have resurged in the last decade because we&#8217;re trying to design algorithms that are secure against a still nonexistent quantum computer. Anthropic&#8217;s theoretical attack requires a computer we don&#8217;t know how to build, at a size that would be impossible to build&#8212;and is slower than existing attacks. Even so, it advances the science, meaning cryptographers can design better algorithms in the future.</p>
+<p>Another reason we err on the side of caution is that we always assume that someone else got there first. Cryptography is inherently adversarial, with much of it happening in secret. When academics discover a new attack, we have no way of knowing that it hasn&#8217;t already been discovered by NSA mathematicians, or their counterparts in Russia, China or another secret spy organization around the world.</p>
+<p>That may be the case with a new AI-discovered attack against elliptic-curve algorithms.</p>
+<p>These algorithms are in wide usage, and underpin the security of things such as internet communications and blockchains. We <a href="https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470">don&#8217;t know</a> the details of what the AI discovered, but there&#8217;s <a href="https://www.linkedin.com/feed/update/urn:li:activity:7534562438206275584/">evidence</a> that the NSA knew about this type of attack a decade ago. And that the attack isn&#8217;t practical enough to subvert any real-world security&#8212;yet. Still, it&#8217;s why many applications use encryption whose keys are larger than the ones the NSA is sounding the alarm about.</p>
+<p>Any new mathematics of attack also becomes a mathematics of defense. Cryptographers are constantly learning from breakthroughs in cryptanalysis to improve algorithm design. AI-fueled discoveries can help us design new cryptography. Or maybe AI systems will develop new algorithms with our help.</p>
+<p>This is what excites me the most about AI-assisted advances in cryptography&#8212;we&#8217;re going to learn a lot.</p>
+<p>Right now, it&#8217;s impossible to prove mathematically that an algorithm is secure. All we can say is: &#8220;A lot of really smart people have tried, over a long period of time, and none of us can break it.&#8221; This is why we prefer older and public&#8212;well-studied&#8212;algorithms over something new or secret. And another reason why AIs in this space will help security in the long run.</p>
+<p>Because cryptographers are so careful, the math is almost never the weakest part of any system. We&#8217;re much better at designing secure cryptographic algorithms than we are at writing secure software, or building secure networks, or convincing people to behave securely. AI&#8217;s advances in hacking are much more dangerous to real-world security than its advances in cryptanalysis.</p>
+<p>Sometimes, though, we still have to update our systems with new cryptography. This also isn&#8217;t new; the cryptographic community has done it repeatedly in previous decades with new cryptographic algorithms.</p>
+<p>The DES algorithm from the 1970s was replaced with algorithms such as Idea in the 1990s and then AES in the 2000s. We updated our hash functions over the decades, from MD4 to MD5 to SHA, SHA-1, and SHA-256. We increased the parameter sizes of our public-key algorithms such as RSA and Diffie-Hellman, and also elliptic-curve systems. We have post-quantum cryptography standards: algorithms we believe are secure against a quantum computer, something that only exists today as a toy prototype in a few research labs.</p>
+<p>Because we prioritize caution, we like to make these transitions before it&#8217;s a crisis.</p>
+<p>We&#8217;re not great at it. Cryptography is embedded deep into the systems we use every day. It&#8217;s in our phones and computers. It secures interbank transfer systems and consumer purchasing. It protects everything. When we had to switch hash functions from MD5 to SHA in the late 1990s, it took companies like Microsoft a decade to do it.</p>
+<p>That isn&#8217;t going to cut it any more. It&#8217;s heartening to see both Google and Mozilla <a href="https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/">announce</a> that they are updating their algorithms quickly.</p>
+<p><a href="https://cybernews.com/ai-news/openai-anthropic-encryption-research/">Pauses</a> on cryptoanalytic research by the frontier AI companies are not a solution. Smaller, open-source models are just a few months behind the state of the art. A few days ago, MiniMax, an AI lab based in Shanghai that makes its models free for anyone to download and use, released a <a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf">report</a> describing several new AI-discovered cryptanalytic attacks. If there is new math to be discovered by AI, it will be&#8212;and soon.</p>
+<p>What cryptographic researchers have been agitating for for decades is crypto agility: the ability to update our cryptographic algorithms as easily as we patch our computers.</p>
+<p>This is not a cryptography problem; it&#8217;s an infrastructure problem. Fixing it all is hard, but it&#8217;s something we need to get better at as the pace of cryptographic breakthrough increases. And it&#8217;s something that will help secure our systems, whether those breakthroughs are due to a quantum computer, an AI, or a brilliant graduate student.</p>
+<p>If this is alarming, it&#8217;s in the same way that climate change is alarming. It&#8217;s very unlikely to kill us tomorrow, but waiting decades is nearly certain to be catastrophic.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html#comments" thr:count="14" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html/feed/atom/" thr:count="14" />
+			<thr:total>14</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[What Apple Knows About Its Users]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html" />
+
+		<id>https://www.schneier.com/?p=73059</id>
+		<updated>2026-12-08T12:08:25Z</updated>
+		<published>2026-12-08T12:07:27Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="Apple" /><category scheme="https://www.schneier.com/" term="data collection" /><category scheme="https://www.schneier.com/" term="LLM" />
+		<summary type="html"><![CDATA[<p><a href="https://8rank.ai/game/apple-intelligence-personal-knowledge-graph">Interesting</a>:</p>
+<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html"><![CDATA[<p><a href="https://8rank.ai/game/apple-intelligence-personal-knowledge-graph">Interesting</a>:</p>
+<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?</p>
+<p>Well, that&#8217;s what is happening, and interestingly enough, there is little documentation of how this whole mechanism works on your Mac. </p></blockquote>
+<p>As far as we know, all of this information stays on the computer and is not shared with Apple.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html#comments" thr:count="33" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html/feed/atom/" thr:count="33" />
+			<thr:total>33</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Privacy Violations in LLMs]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" />
+
+		<id>https://www.schneier.com/?p=73055</id>
+		<updated>2026-12-07T12:03:26Z</updated>
+		<published>2026-12-07T12:03:20Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="leaks" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="privacy" /><category scheme="https://www.schneier.com/" term="supply chain" />
+		<summary type="html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:</p>
+<ul>
+<li>Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
+<li>Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
+<li>Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.</ul>
+</blockquote>
+<p>Details at the link.</p>
+<p>News <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/">article</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html#comments" thr:count="15" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html/feed/atom/" thr:count="15" />
+			<thr:total>15</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: Giant Squid in Newfoundland]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html" />
+
+		<id>https://www.schneier.com/?p=72977</id>
+		<updated>2026-12-04T22:03:25Z</updated>
+		<published>2026-12-04T22:03:12Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>The two have an <a href="https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615">interesting history</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html"><![CDATA[<p>The two have an <a href="https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615">interesting history</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html#comments" thr:count="21" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html/feed/atom/" thr:count="21" />
+			<thr:total>21</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Detecting Police Cars Using Wi-Fi and Bluetooth]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html" />
+
+		<id>https://www.schneier.com/?p=73052</id>
+		<updated>2026-12-04T12:02:54Z</updated>
+		<published>2026-12-04T12:02:30Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="Android" /><category scheme="https://www.schneier.com/" term="Bluetooth" /><category scheme="https://www.schneier.com/" term="cars" /><category scheme="https://www.schneier.com/" term="police" /><category scheme="https://www.schneier.com/" term="Wi-Fi" />
+		<summary type="html"><![CDATA[<p>SØPHIA is an Android app that <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">detects</a> undercover police cars by their electromagnetic broadcasting:</p>
+<blockquote><p>More details from the dev:</p>
+<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>
+<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>
+<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html"><![CDATA[<p>SØPHIA is an Android app that <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth">detects</a> undercover police cars by their electromagnetic broadcasting:</p>
+<blockquote><p>More details from the dev:</p>
+<p>&#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.&#8221;</p>
+<p>&#8220;A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p>
+<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html#comments" thr:count="9" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html/feed/atom/" thr:count="9" />
+			<thr:total>9</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[NSA Urging Rapid Transition to Post-Quantum Cryptography]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" />
+
+		<id>https://www.schneier.com/?p=73093</id>
+		<updated>2026-12-03T17:10:39Z</updated>
+		<published>2026-12-03T12:25:37Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptography" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="NSA" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p>The NSA just published a <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>
+<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"><![CDATA[<p>The NSA just published a <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">press release</a>&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;:</p>
+<blockquote><p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available.</p></blockquote>
+<p>This surprised me. The post-quantum algorithms we have are all relatively new, and therefore far less cryptographically studied. That implies that they are more vulnerable to AI cryptanalysis, and not safer alternatives.</p>
+<p>I think the answer is in <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">another</a> NSA release, talking about what to prioritize:</p>
+<blockquote><p>Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).</p></blockquote>
+<p>This implies a break to elliptic curve systems. Almost certainly not a break that exposes operational systems, but one that significantly weakens the current parameters. (Remember that cryptographers have very different definitions of &#8220;broken&#8221; than regular people do. We think an algorithm is broken is if it weaker than expected, not if it can expose operational systems.)</p>
+<p>Some <a href="https://words.filippo.io/nsa-advisory/">commentary</a>:</p>
+<blockquote><p>They are <i>explicitly</i> calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications). This implicates X25519/Curve25519/Ed25519 along with P-256.</p>
+<p>They are not calling out RSA.</p>
+<p>&#8220;DSA&#8221; and &#8220;deprecated Diffie-Hellman groups&#8221; mean finite field DSA and DH, which you already should not be doing and that are essentially gone from the TLS, WebPKI, and SSH ecosystems.</p>
+<p>&#8220;Pairing-based cryptography&#8221; is preponderantly done over curves with ~256-bit prime subgroup order, so it&#8217;s another hint we lost 256-bit ECC specifically. (Don&#8217;t be confused by BLS12-381&#8217;s name, its group order is 255 bits.)</p>
+<blockquote><p>If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications.</p></blockquote>
+<p>The NSA wants you to move to PQC i<i>n such a rush</i> that it&#8217;s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it&#8217;s the most widely available solution.</p></blockquote>
+<p>Something&#8217;s going to drop.</p>
+<p>EDITED TO ADD: <a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption">News <a href="https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html">articles</a>.</p>
+<p>CISA released a <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">statement</a> that tries to dial back any panic:</p>
+<blockquote><p>Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.</p></blockquote>
+<p>There&#8217;s also a short <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">joint statement</a> from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:</p>
+<blockquote><p>We strongly support the <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">guidance issued?</a> by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.</p></blockquote>
+<p>I don&#8217;t think the <a href="https://x.com/eastdakota/status/2128329678633287903">panicked</a> <a href="https://www.forbes.com/sites/barrycollins/2026/12/03/panic-dont-panic-big-techs-mixed-messaging-on-cryptography-crisis/">statements</a> are warranted, but this seems real and important. The NSA does not make these sorts of statements lightly.</p>
+<p>EDITED TO ADD: OpenAI is telling its AI researchers to <a href="https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math">stop</a> <a href="https://archive.ph/NgmHY">doing</a> cryptography. That&#8217;ll help for a few months, until the open-source models catch up in capabilities.</p>
+<p>EDITED TO ADD: I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of &#8220;broken&#8221; than normal people do.) I don&#8217;t know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html#comments" thr:count="82" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html/feed/atom/" thr:count="82" />
+			<thr:total>82</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[UK Forced to Admit it Served Apple with a Secret Decryption Order]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html" />
+
+		<id>https://www.schneier.com/?p=73049</id>
+		<updated>2026-12-03T12:08:45Z</updated>
+		<published>2026-12-03T12:07:51Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="Apple" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="secrecy" /><category scheme="https://www.schneier.com/" term="UK" />
+		<summary type="html"><![CDATA[<p>We all kind of knew this, but the UK government has been <a href="https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/">forced</a> to admit it:</p>
+<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href="https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com">Technical Capability Notice</a> (TCN). These are secret orders issued under Section 253 of the <a href="https://www.legislation.gov.uk/ukpga/2016/25/contents?ref=macanorak.com">Investigatory Powers Act 2016</a>, which gives the UK government powers to require technology companies to make changes to their services to facilitate the exercise of investigatory powers. Today, the <a href="https://www.gov.uk/government/organisations/investigatory-powers-tribunal?ref=macanorak.com">Investigatory Powers Tribunal</a> has ruled that the UK government ...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html"><![CDATA[<p>We all kind of knew this, but the UK government has been <a href="https://macanorak.com/uk-government-forced-to-admit-it-issued-apple-a-secret-encryption-order/">forced</a> to admit it:</p>
+<blockquote><p>Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a <a href="https://fipr.org/20250721-AppleTCN.pdf?ref=macanorak.com">Technical Capability Notice</a> (TCN). These are secret orders issued under Section 253 of the <a href="https://www.legislation.gov.uk/ukpga/2016/25/contents?ref=macanorak.com">Investigatory Powers Act 2016</a>, which gives the UK government powers to require technology companies to make changes to their services to facilitate the exercise of investigatory powers. Today, the <a href="https://www.gov.uk/government/organisations/investigatory-powers-tribunal?ref=macanorak.com">Investigatory Powers Tribunal</a> has ruled that the UK government <em>must acknowledge that it issued Apple with such a notice</em>.</p>
+<p>This is a big deal. Whilst it doesn&#8217;t mean we suddenly know everything the UK government wants Apple to do, the government&#8217;s attempt to keep even the existence of the order secret has now suffered a major defeat.</p></blockquote>
+<p>This is why Apple stopped providing its Advanced Data Protection capability in the UK.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html#comments" thr:count="8" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html/feed/atom/" thr:count="8" />
+			<thr:total>8</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Location Detection Using Quantum Mechanics]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html" />
+
+		<id>https://www.schneier.com/?p=73047</id>
+		<updated>2026-12-02T12:05:09Z</updated>
+		<published>2026-12-02T12:04:37Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="geolocation" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
+<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html"><![CDATA[<p>Totally impractical, but <a href="https://gizmodo.com/physicists-found-a-quantum-trick-to-catch-people-faking-their-location-2000842436">interesting</a>:</p>
+<blockquote><p>Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; whereas whoever made the call is the &#8220;prover.&#8221; Each verifier sends random bits to the location the prover claims they&#8217;re at, along with a photon carrying that non-duplicable quantum information. The two verifier-photons become entangled, with correlations that can &#8220;only be fully recovered when measuring both particles,&#8221; Shalm explained.</p>
+<p>The prover uses the bits to determine how to measure the photon and send back their results. If the result comes back within the expected time window imposed by the speed of light, and the statistical correlations look consistent, then the verifiers know the prover isn&#8217;t lying about their location.</p>
+<p>&#8220;This protocol is a bit like a quantum version of sonar or radar,&#8221; Shalm said. &#8220;Just like dolphins use the round-trip time of sound to map out their environment and judge distance, we use the timing of signals to locate where the quantum measurement took place.&#8221;</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html#comments" thr:count="5" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html/feed/atom/" thr:count="5" />
+			<thr:total>5</thr:total>
+			</entry>
+	</feed>
