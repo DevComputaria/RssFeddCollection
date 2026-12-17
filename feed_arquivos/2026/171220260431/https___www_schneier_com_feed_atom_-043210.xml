@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-US"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	>
+	<title type="text">Schneier on Security</title>
+	<subtitle type="text"></subtitle>
+
+	<updated>2026-12-16T12:03:36Z</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
+	<id>https://www.schneier.com/feed/atom/</id>
+	<link rel="self" type="application/atom+xml" href="https://www.schneier.com/feed/atom/" />
+
+	
+<icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
+	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Hacking the Law]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html" />
+
+		<id>https://www.schneier.com/?p=73156</id>
+		<updated>2026-12-16T12:03:36Z</updated>
+		<published>2026-12-16T12:02:57Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="exploits" /><category scheme="https://www.schneier.com/" term="hacking" /><category scheme="https://www.schneier.com/" term="laws" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="noncomputer hacks" /><category scheme="https://www.schneier.com/" term="vulnerabilities" />
+		<summary type="html"><![CDATA[<p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>
+<p>Someone <a href="https://lexifina.com/blog/searching-the-tax-code-for-loopholes">just</a> <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href="https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods">tax law</a> of 202 countries.</p>
+<p>This is all early days for this sort of thing, but really interesting. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use. I&#8217;m sure this kind of thing is happening in the basements of large investment banks right now...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html"><![CDATA[<p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>
+<p>Someone <a href="https://lexifina.com/blog/searching-the-tax-code-for-loopholes">just</a> <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href="https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods">tax law</a> of 202 countries.</p>
+<p>This is all early days for this sort of thing, but really interesting. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use. I&#8217;m sure this kind of thing is happening in the basements of large investment banks right now.</p>
+<p>Separately, <a href="https://archive.codenewsletter.ai/2130939600399106551">someone else</a> formalized the Indian constitution in LEAN.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html#comments" thr:count="5" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html/feed/atom/" thr:count="5" />
+			<thr:total>5</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[AI Recovers Typing from Audio]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html" />
+
+		<id>https://www.schneier.com/?p=73153</id>
+		<updated>2026-12-15T12:04:33Z</updated>
+		<published>2026-12-15T12:03:49Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="computer security" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="passwords" />
+		<summary type="html"><![CDATA[<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>
+<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html"><![CDATA[<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&amp;js_challenge=1&amp;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&amp;jsc_orig_r=">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>
+<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html#comments" thr:count="8" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html/feed/atom/" thr:count="8" />
+			<thr:total>8</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>B. Schneier</name>
+							<uri>https://www.schneier.com/</uri>
+						</author>
+
+		<title type="html"><![CDATA[Upcoming Speaking Engagements]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html" />
+
+		<id>https://www.schneier.com/?p=73128</id>
+		<updated>2026-12-14T17:10:06Z</updated>
+		<published>2026-12-14T17:09:37Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" />
+		<summary type="html"><![CDATA[<p>This is a current list of where and when I am scheduled to speak:</p>
+<ul>
+<li>I’m speaking at <a href="https://capricon.org/">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>
+</ul>
+<p>The list is maintained on <a href="https://www.schneier.com/events/">this page</a>.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html"><![CDATA[<p>This is a current list of where and when I am scheduled to speak:</p>
+<ul>
+<li>I’m speaking at <a href="https://capricon.org/">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>
+</ul>
+<p>The list is maintained on <a href="https://www.schneier.com/events/">this page</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html#comments" thr:count="0" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html/feed/atom/" thr:count="0" />
+			<thr:total>0</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[AI Solves J.O. Mauborgone’s 1915 Cipher]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html" />
+
+		<id>https://www.schneier.com/?p=73115</id>
+		<updated>2026-12-14T12:05:32Z</updated>
+		<published>2026-12-14T12:04:40Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="cryptography" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="LLM" />
+		<summary type="html"><![CDATA[<p>Another historical cipher is <a href="https://cyphersolver.com/mauborgne1915.html">solved</a> using AI.</p>
+<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>
+<p>Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html"><![CDATA[<p>Another historical cipher is <a href="https://cyphersolver.com/mauborgne1915.html">solved</a> using AI.</p>
+<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p>
+<p>Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known.</p>
+<p>The system: A running key with odd shifts: each plaintext letter is moved back by an odd number of places set by the key letter under it, so every cipher letter has the opposite alphabet parity to its plaintext letter. The key text is the first two paragraphs of Part V, p. 357, of the Engineer Field Manual, with &#8220;Field fortification&#8221; replaced by &#8220;It&#8221;.</p>
+<p>How it was deciphered: By the contributor&#8217;s record, Claude Fable 5.2 (Anthropic), working at his direction, found the key text and the plaintext from the ciphertext alone on 11 November 2026. Checked here with a second decoder: the rule reproduces 489 of 499 letters, and 495 positions have an odd shift.</p></blockquote>
+<p>AI&#8217;s ability to go through an enormous amount of data, and combining different sources of data in different ways, make it uniquely capable of solving these historical systems.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html#comments" thr:count="8" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html/feed/atom/" thr:count="8" />
+			<thr:total>8</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html" />
+
+		<id>https://www.schneier.com/?p=72980</id>
+		<updated>2026-12-11T22:06:47Z</updated>
+		<published>2026-12-11T22:06:33Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>Nice <a href="https://www.surfer.com/news/giant-squid-antarctic-photos">photo</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html"><![CDATA[<p>Nice <a href="https://www.surfer.com/news/giant-squid-antarctic-photos">photo</a>.</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html#comments" thr:count="21" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html/feed/atom/" thr:count="21" />
+			<thr:total>21</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Stealing Cryptocurrency Using Look-Alike Addresses]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html" />
+
+		<id>https://www.schneier.com/?p=73067</id>
+		<updated>2026-12-11T12:04:04Z</updated>
+		<published>2026-12-11T12:04:04Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="cryptocurrency" /><category scheme="https://www.schneier.com/" term="scams" /><category scheme="https://www.schneier.com/" term="theft" />
+		<summary type="html"><![CDATA[<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money.</p>
+<p>This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&#8217;ve given money to. If I can slip an account that looks almost identical to an account you&#8217;re used to paying, then you might accidentally pay that account instead of the account you intend to pay.</p>
+<p>The way this works in practice is that scammers find accounts that repeatedly send payments to particular wallets&#8212;this is cryptocurrency, remember, so there is no transaction privacy, only anonymity&#8212;and send worthless transactions to potential victims from look-alike accounts, hoping that the victim will make the mistake...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html"><![CDATA[<p>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You&#8217;ve lost the money.</p>
+<p>This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you&#8217;ve given money to. If I can slip an account that looks almost identical to an account you&#8217;re used to paying, then you might accidentally pay that account instead of the account you intend to pay.</p>
+<p>The way this works in practice is that scammers find accounts that repeatedly send payments to particular wallets&#8212;this is cryptocurrency, remember, so there is no transaction privacy, only anonymity&#8212;and send worthless transactions to potential victims from look-alike accounts, hoping that the victim will make the mistake.</p>
+<p>This scam exploits the fact that addresses are long and unreadable, so people copy them from their own transaction history. The attacker generates an address whose first and last few characters match an address the victim paid before, then sends the victim a worthless transfer from it so the fake appears in their history.</p>
+<p>This is happening. <a href="https://freezecheck.org/research/poisoning-losses-en.html">Here&#8217;s a report</a>.</p>
+<blockquote><p>Key findings:</p>
+<ul>
+<li>At least 89.0 million USDT in under three years. 3,894 payments of 10 USDT or more from 3,833 wallets went to 3,817 look-alike addresses. The counting rules are strict, so this is a lower bound: in a multi-victim TRON case reported publicly in August 2026, 10.2M in stablecoins reached the collection wallet, and the payments that pass these rules account for 1.8M of it.
+<li>Fewer victims, the same money. 2024: 2,155 payments, 33.9M USDT. 2025: 1,247 payments, 27.6M. 2026 through November 10: 449 payments, 26.9M. About five times fewer payments than in 2024 and almost the same sum.
+<li>A few large payments carry the total. The median loss is 3,200 USDT. 165 payments of 100,000 USDT or more make up 55.2M (62%); 9 payments of 1M or more make up 21.0M (24%).
+<li>The largest: 4,500,000 USDT on March 22, 2024, less than a minute after a lure arrived. The same wallet had sent 5M USDT to the real address two minutes earlier.
+<li>Three characters at the start, five at the end. In almost all cases the fake matches the real address in the first 3­4 characters after T and the last 5­7. The most common match, 3 and 5, accounts for 2,077 payments.
+<li>Half the mistakes come within a day. Median time from the last lure to the mistaken payment is about 25 hours; 20% happen within an hour, 49% within a day.
+<li>Many notice right away. In 1,552 cases (23.4M USDT) the victim then sent the same amount to the real address.
+<li>Tether froze none of the 3,817 look-alike addresses that received the money,</ul>
+</blockquote>
+<p>Yet another reason to stay far, far away from cryptocurrencies.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html#comments" thr:count="34" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html/feed/atom/" thr:count="34" />
+			<thr:total>34</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Character.ai Wants to Sell Its Personal Data]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html" />
+
+		<id>https://www.schneier.com/?p=73063</id>
+		<updated>2026-12-10T12:04:26Z</updated>
+		<published>2026-12-10T12:03:43Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="chatbots" /><category scheme="https://www.schneier.com/" term="privacy" />
+		<summary type="html"><![CDATA[<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href="https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>
+<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html"><![CDATA[<p>The company Character.ai, now in bankruptcy proceedings, wants to <a href="https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664">sell</a> millions of chat transcripts. A coalition of state attorneys general are suing to block the sale.</p>
+<p>This is not the first time we&#8217;ve seen data as a valuable asset in a bankruptcy proceeding.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html#comments" thr:count="7" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html/feed/atom/" thr:count="7" />
+			<thr:total>7</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html" />
+
+		<id>https://www.schneier.com/?p=73119</id>
+		<updated>2026-12-09T12:03:33Z</updated>
+		<published>2026-12-09T12:03:32Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="encryption" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="quantum cryptography" />
+		<summary type="html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security">The Guardian</a>.</em></p>
+<p>It&#8217;s been a crazy week for cryptography and AI.</p>
+<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>
+<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&#8217;ve done it at least twice in the last week...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"><![CDATA[<p><em>This essay originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security">The Guardian</a>.</em></p>
+<p>It&#8217;s been a crazy week for cryptography and AI.</p>
+<p>For those who aren&#8217;t following the details, cryptography is the complex mathematics of modern secret codes. It&#8217;s what lets us do email, banking and other transactions knowing our messages won&#8217;t be intercepted in transit.</p>
+<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They&#8217;ve done it at least twice in the last week.</p>
+<p>This sounds alarming, but&#8212;as a cryptographer&#8212;I want you to know that it&#8217;s not. Cryptanalytic advances happen all the time, and cryptographers design algorithms anticipating that computers will get faster and that cryptanalysis will get better, and that exceptionally clever people will spend considerable portions of their lives trying to break them.</p>
+<p>We welcome that, even from AI. Every improvement in cryptanalysis informs how we design the next generation of cryptographic systems. AI is increasing the pace. In response, we need to increase the pace with which we deploy these advances. We know what to do; actually doing it is what&#8217;s hard.</p>
+<p>Cryptographers are a careful bunch. We overengineer our algorithms. And by this, I mean we regularly say things like: &#8220;It&#8217;ll take four times the age of the universe&#8221; for an attacker to reverse this financial transaction. Or: &#8220;It requires more atoms than there are in the universe&#8221; to build a computer that makes an attack feasible. I&#8217;m not exaggerating; these are real safety margins.</p>
+<p>When cryptographers talk about something being broken, we have a rather peculiar definition of the word. It sounds bad, but to us, it&#8217;s not. When someone discovers an attack that, say, requires a computer that&#8217;s only the size of the planet and takes one-tenth the age of the universe, we consider that a significant cryptographic break. It&#8217;s not enabling anyone to read your emails, empty your bank account, or impersonate you on WhatsApp, but it means the mathematics have moved forward&#8212;and we use that knowledge to improve the next algorithms we design.</p>
+<p>An example is Anthropic&#8217;s recent cryptanalytic <a href="https://x.com/AnthropicAI/status/2127538548119339339">result</a> against a lattice-based algorithm.</p>
+<p>Lattice algorithms aren&#8217;t new, but they have resurged in the last decade because we&#8217;re trying to design algorithms that are secure against a still nonexistent quantum computer. Anthropic&#8217;s theoretical attack requires a computer we don&#8217;t know how to build, at a size that would be impossible to build&#8212;and is slower than existing attacks. Even so, it advances the science, meaning cryptographers can design better algorithms in the future.</p>
+<p>Another reason we err on the side of caution is that we always assume that someone else got there first. Cryptography is inherently adversarial, with much of it happening in secret. When academics discover a new attack, we have no way of knowing that it hasn&#8217;t already been discovered by NSA mathematicians, or their counterparts in Russia, China or another secret spy organization around the world.</p>
+<p>That may be the case with a new AI-discovered attack against elliptic-curve algorithms.</p>
+<p>These algorithms are in wide usage, and underpin the security of things such as internet communications and blockchains. We <a href="https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470">don&#8217;t know</a> the details of what the AI discovered, but there&#8217;s <a href="https://www.linkedin.com/feed/update/urn:li:activity:7534562438206275584/">evidence</a> that the NSA knew about this type of attack a decade ago. And that the attack isn&#8217;t practical enough to subvert any real-world security&#8212;yet. Still, it&#8217;s why many applications use encryption whose keys are larger than the ones the NSA is sounding the alarm about.</p>
+<p>Any new mathematics of attack also becomes a mathematics of defense. Cryptographers are constantly learning from breakthroughs in cryptanalysis to improve algorithm design. AI-fueled discoveries can help us design new cryptography. Or maybe AI systems will develop new algorithms with our help.</p>
+<p>This is what excites me the most about AI-assisted advances in cryptography&#8212;we&#8217;re going to learn a lot.</p>
+<p>Right now, it&#8217;s impossible to prove mathematically that an algorithm is secure. All we can say is: &#8220;A lot of really smart people have tried, over a long period of time, and none of us can break it.&#8221; This is why we prefer older and public&#8212;well-studied&#8212;algorithms over something new or secret. And another reason why AIs in this space will help security in the long run.</p>
+<p>Because cryptographers are so careful, the math is almost never the weakest part of any system. We&#8217;re much better at designing secure cryptographic algorithms than we are at writing secure software, or building secure networks, or convincing people to behave securely. AI&#8217;s advances in hacking are much more dangerous to real-world security than its advances in cryptanalysis.</p>
+<p>Sometimes, though, we still have to update our systems with new cryptography. This also isn&#8217;t new; the cryptographic community has done it repeatedly in previous decades with new cryptographic algorithms.</p>
+<p>The DES algorithm from the 1970s was replaced with algorithms such as Idea in the 1990s and then AES in the 2000s. We updated our hash functions over the decades, from MD4 to MD5 to SHA, SHA-1, and SHA-256. We increased the parameter sizes of our public-key algorithms such as RSA and Diffie-Hellman, and also elliptic-curve systems. We have post-quantum cryptography standards: algorithms we believe are secure against a quantum computer, something that only exists today as a toy prototype in a few research labs.</p>
+<p>Because we prioritize caution, we like to make these transitions before it&#8217;s a crisis.</p>
+<p>We&#8217;re not great at it. Cryptography is embedded deep into the systems we use every day. It&#8217;s in our phones and computers. It secures interbank transfer systems and consumer purchasing. It protects everything. When we had to switch hash functions from MD5 to SHA in the late 1990s, it took companies like Microsoft a decade to do it.</p>
+<p>That isn&#8217;t going to cut it any more. It&#8217;s heartening to see both Google and Mozilla <a href="https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/">announce</a> that they are updating their algorithms quickly.</p>
+<p><a href="https://cybernews.com/ai-news/openai-anthropic-encryption-research/">Pauses</a> on cryptoanalytic research by the frontier AI companies are not a solution. Smaller, open-source models are just a few months behind the state of the art. A few days ago, MiniMax, an AI lab based in Shanghai that makes its models free for anyone to download and use, released a <a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf">report</a> describing several new AI-discovered cryptanalytic attacks. If there is new math to be discovered by AI, it will be&#8212;and soon.</p>
+<p>What cryptographic researchers have been agitating for for decades is crypto agility: the ability to update our cryptographic algorithms as easily as we patch our computers.</p>
+<p>This is not a cryptography problem; it&#8217;s an infrastructure problem. Fixing it all is hard, but it&#8217;s something we need to get better at as the pace of cryptographic breakthrough increases. And it&#8217;s something that will help secure our systems, whether those breakthroughs are due to a quantum computer, an AI, or a brilliant graduate student.</p>
+<p>If this is alarming, it&#8217;s in the same way that climate change is alarming. It&#8217;s very unlikely to kill us tomorrow, but waiting decades is nearly certain to be catastrophic.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html#comments" thr:count="16" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html/feed/atom/" thr:count="16" />
+			<thr:total>16</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[What Apple Knows About Its Users]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html" />
+
+		<id>https://www.schneier.com/?p=73059</id>
+		<updated>2026-12-08T12:08:25Z</updated>
+		<published>2026-12-08T12:07:27Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="Apple" /><category scheme="https://www.schneier.com/" term="data collection" /><category scheme="https://www.schneier.com/" term="LLM" />
+		<summary type="html"><![CDATA[<p><a href="https://8rank.ai/game/apple-intelligence-personal-knowledge-graph">Interesting</a>:</p>
+<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html"><![CDATA[<p><a href="https://8rank.ai/game/apple-intelligence-personal-knowledge-graph">Interesting</a>:</p>
+<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?</p>
+<p>Well, that&#8217;s what is happening, and interestingly enough, there is little documentation of how this whole mechanism works on your Mac. </p></blockquote>
+<p>As far as we know, all of this information stays on the computer and is not shared with Apple.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html#comments" thr:count="36" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html/feed/atom/" thr:count="36" />
+			<thr:total>36</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Privacy Violations in LLMs]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html" />
+
+		<id>https://www.schneier.com/?p=73055</id>
+		<updated>2026-12-07T12:03:26Z</updated>
+		<published>2026-12-07T12:03:20Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="leaks" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="privacy" /><category scheme="https://www.schneier.com/" term="supply chain" />
+		<summary type="html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"><![CDATA[<p>Turns out LLMs regularly <a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks">violate privacy</a>:</p>
+<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p>
+<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:</p>
+<ul>
+<li>Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
+<li>Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
+<li>Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.</ul>
+</blockquote>
+<p>Details at the link.</p>
+<p>News <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/">article</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html#comments" thr:count="15" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html/feed/atom/" thr:count="15" />
+			<thr:total>15</thr:total>
+			</entry>
+	</feed>
