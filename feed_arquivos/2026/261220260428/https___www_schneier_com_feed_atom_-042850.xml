@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xml:lang="en-US"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	>
+	<title type="text">Schneier on Security</title>
+	<subtitle type="text"></subtitle>
+
+	<updated>2026-12-25T22:01:45Z</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.schneier.com/" />
+	<id>https://www.schneier.com/feed/atom/</id>
+	<link rel="self" type="application/atom+xml" href="https://www.schneier.com/feed/atom/" />
+
+	
+<icon>https://www.schneier.com/wp-content/uploads/2020/06/cropped-favicon-1-32x32.png</icon>
+	<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html" />
+
+		<id>https://www.schneier.com/?p=73176</id>
+		<updated>2026-12-25T22:01:45Z</updated>
+		<published>2026-12-25T22:01:41Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>Scientists are <a href="https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"><![CDATA[<p>Scientists are <a href="https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino">warning</a> that this season&#8217;s El Nino will result in more jumbo squid off the Calfornia coast.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html#comments" thr:count="3" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html/feed/atom/" thr:count="3" />
+			<thr:total>3</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Anthropic’s 222 Cryptography Research Results]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html" />
+
+		<id>https://www.schneier.com/?p=73206</id>
+		<updated>2026-12-24T12:07:47Z</updated>
+		<published>2026-12-24T12:07:46Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="cryptography" />
+		<summary type="html"><![CDATA[<p>Without fanfare or explanation, Anthropic created a <a href="https://github.com/anthropics/crypto-notes/tree/main/notes">Github repository</a> with 222 cryptography research papers. <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/">Initial perusals</a> aren&#8217;t very positive:</p>
+<blockquote><p>Takeaway:</p>
+<p>AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.</p>
+<p>What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, &#8220;public-key encryption from symmetric cryptography&#8221; repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014)...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"><![CDATA[<p>Without fanfare or explanation, Anthropic created a <a href="https://github.com/anthropics/crypto-notes/tree/main/notes">Github repository</a> with 222 cryptography research papers. <a href="https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/">Initial perusals</a> aren&#8217;t very positive:</p>
+<blockquote><p>Takeaway:</p>
+<p>AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.</p>
+<p>What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, &#8220;public-key encryption from symmetric cryptography&#8221; repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014).</p>
+<p>Dumping 222 dense notes in one release ensures that titles and &#8220;proved in Lean&#8221; badges travel far faster than anyone can check the fine print. A formal proof only guarantees that a conclusion follows from its definitions and assumptions. Deciding whether those definitions match real hardware, whether the assumptions hold up, and whether the bounds mean anything at real sizes is still design-level cryptographic judgment.</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html#comments" thr:count="21" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html/feed/atom/" thr:count="21" />
+			<thr:total>21</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Anthropic’s Offer to Fund Biology Research]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html" />
+
+		<id>https://www.schneier.com/?p=73203</id>
+		<updated>2026-12-23T12:01:42Z</updated>
+		<published>2026-12-23T12:01:00Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="LLM" />
+		<summary type="html"><![CDATA[<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai">The Guardian</a>.</em></p>
+<p>AI is coming for biology.</p>
+<p>Last week, Anthropic <a href="https://www.anthropic.com/conjectures">announced</a> new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them.</p>
+<p>These are hypotheses: things that Claude is suggesting <em>might</em> be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation&#8212;and that requires human scientists. To bridge this gap, ...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html"><![CDATA[<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href="https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai">The Guardian</a>.</em></p>
+<p>AI is coming for biology.</p>
+<p>Last week, Anthropic <a href="https://www.anthropic.com/conjectures">announced</a> new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them.</p>
+<p>These are hypotheses: things that Claude is suggesting <em>might</em> be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation&#8212;and that requires human scientists. To bridge this gap, <a href="https://www.theguardian.com/technology/anthropic">Anthropic</a> is offering up to $100m in grants, both cash and Claude credits, to academic researchers to check the hundreds of conjectures Claude generated.</p>
+<p>This might sound like a great deal for professors and their graduate students whose research has been brought to a virtual standstill by current federal grant chaos. It&#8217;s not.</p>
+<p>Anthropic&#8217;s offer turns what it means to be a scientist on its head, and undermines what scientific research is and how we benefit from it.</p>
+<p>The fundamental shift here is an inversion of roles. Instead of scientists trying to understand the world, and using technological tools&#8212;such as AI&#8212;to assist them, this approach makes the AI the principal investigator.</p>
+<p>At best, human researchers become tools operated by the AI model: outsourced lab hands hired to do the dirty work and check the computer&#8217;s guesses. More likely, the researchers are training their own replacement: an even-more-powerful centralized, privately held AI model.</p>
+<p>This is the poison pill hidden in these grants. Anthropic purports to be generous in its licensing of the results from its grant funding; universities keep any intellectual property resulting from this funding. But that&#8217;s not what matters here. Within six months, Anthropic <a href="https://www.anthropic.com/conjectures">expects grant recipients</a> to publish not only successes, but also negative results to qualify for follow-on funding. While it&#8217;s useful for scientists to learn about each other&#8217;s failures, Anthropic is probably demanding it because they need both positive and negative signals to make Claude ever more powerful and profitable.</p>
+<p>This grant structure financially benefits Anthropic far more than the researchers. Because now that they have <a href="https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/">gobbled every book</a> they can get their hands on and scraped every corner of the internet, the AI companies are after the one thing that they don&#8217;t have: tactile knowledge of the real world.</p>
+<p>At the same time, Anthropic keeps private the models, the tens of thousands of discarded leads, and the details of the filtering process behind the 270 conjectures. Only the downstream half of the scientific method is visible to the public.</p>
+<p>We keep hearing that AI labs need to hit the brakes: slow the rate of advancement of AI models, or even stop all AI work. That this is the stance of some at frontier AI labs, <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">including Anthropic&#8217;s CEO</a>, gives away the game. It presents AI as an all-or-nothing bargain: either agree to our terms and give us the information and power to further disempower you, or stop us and nobody benefits.</p>
+<p>We think there&#8217;s a third option: to realize the benefits of AI-driven advances without centralizing ownership, control or power.</p>
+<p>As the people with actual wet labs and deep expertise in biological research, university and research lab leaders should use their leverage to negotiate a better bargain.</p>
+<p>Since public knowledge and data were used to produce the conjectures, any follow-on experiments must further public knowledge, with no private gatekeepers. This includes both biological results and any AI advances that stem from the work. Equivalent funding should go towards developing open AI models.</p>
+<p>There should be no requirement that researchers integrate Claude models into their workflows, and ways for them to avoid lock-in if they do.</p>
+<p>For centuries, science has advanced through exploration, data collection, experimentation, and debate&#8212;all in the public arena. A research idea not only has to withstand the scrutiny of one&#8217;s own collaborators and institution, but peer reviewers and the scientific community at large.</p>
+<p>Fellow scientists challenge ideas, propose alternatives and scrutinize experiments and data. Sometimes this results in long-running and fierce contests over fundamental concepts. In the end, knowledge, tools, techniques and data accumulate to the public. We all benefit directly from this; it&#8217;s the source of all the breakthroughs we have seen over the last century.</p>
+<p>It&#8217;s also the source of all the breakthroughs in AI, including these conjectures from Anthropic. Claude didn&#8217;t generate these conjectures out of thin air; they were built upon biological data and knowledge produced by humans: billions of dollars of public research funds, and decades of hard work of professors and students working for far less than what Anthropic pays its staff.</p>
+<p>Tools have been fundamental to the advancement of science. Galileo could only make the discoveries he did by building new tools for those discoveries. Key developments in the understanding of the genetic roots of cancer <a href="https://www.degruyterbrill.com/document/doi/10.4159/harvard.9780674332874/html">depended</a> on new lab tools and technologies that scientists could freely share and build upon.</p>
+<p>AI is the latest such tool, one with enormous power and potential. But a tool can cut you if you hold it wrong&#8212;or if someone else grabs the handle.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html#comments" thr:count="14" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html/feed/atom/" thr:count="14" />
+			<thr:total>14</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Meta Spies on Muse Conversations]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html" />
+
+		<id>https://www.schneier.com/?p=73193</id>
+		<updated>2026-12-21T12:02:15Z</updated>
+		<published>2026-12-21T12:02:10Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="Meta" /><category scheme="https://www.schneier.com/" term="privacy" />
+		<summary type="html"><![CDATA[<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href="https://muse.ai/blog/muse-interests-connector">interests</a>&#8220;:</p>
+<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote>
+<p>Basically, they will use your Muse conversations to target ads.</p>
+<p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"><![CDATA[<p>Of course Meta is spying on your conversations with its AI models&#8212;how could they resist? Now they&#8217;ve made it official, with something called &#8220;<a href="https://muse.ai/blog/muse-interests-connector">interests</a>&#8220;:</p>
+<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta&#8217;s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote>
+<p>Basically, they will use your Muse conversations to target ads.</p>
+<p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users.</p>
+<p><a href="https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/">More</a>:</p>
+<blockquote><p>Meta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences. In addition, you&#8217;ll have full visibility of your summary and will be able to edit it as you see fit. To do so, you&#8217;ll have to go into Muse&#8217;s Settings and open the Interests connector. From there, you&#8217;ll be able to ask the agent to remove interests you don&#8217;t want to share with Meta&#8217;s other apps.</p></blockquote>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html#comments" thr:count="28" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html/feed/atom/" thr:count="28" />
+			<thr:total>28</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Friday Squid Blogging: Two Hours of Squid]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html" />
+
+		<id>https://www.schneier.com/?p=72984</id>
+		<updated>2026-12-18T22:04:32Z</updated>
+		<published>2026-12-18T22:03:46Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="squid" />
+		<summary type="html"><![CDATA[<p>The Monterey Bay Aquarium has a <a href="https://www.youtube.com/watch?v=J2UyOTS3UCE">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p>
+<p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"><![CDATA[<p>The Monterey Bay Aquarium has a <a href="https://www.youtube.com/watch?v=J2UyOTS3UCE">two-hour</a> video from their squid tank. Perfect background video for whatever you&#8217;re doing.</p>
+<p>One comment: &#8220;42:59 Slight traffic accident results in ink explosion and zoomies.&#8221;</p>
+<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered.</p>
+<p><a href="https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html">Blog moderation policy.</a></p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html#comments" thr:count="22" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html/feed/atom/" thr:count="22" />
+			<thr:total>22</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[AI Used to Recover Shredded Documents]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html" />
+
+		<id>https://www.schneier.com/?p=73174</id>
+		<updated>2026-12-18T12:02:07Z</updated>
+		<published>2026-12-18T12:01:55Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="data destruction" /><category scheme="https://www.schneier.com/" term="shredders" />
+		<summary type="html"><![CDATA[<p>This technology isn&#8217;t new, but now it&#8217;s <a href="https://archive.codenewsletter.ai/2132926162313920640">commonly available</a>:</p>
+<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote>
+<p>The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I&#8217;m sure the model can deal with a few thousand photos as input as well...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html"><![CDATA[<p>This technology isn&#8217;t new, but now it&#8217;s <a href="https://archive.codenewsletter.ai/2132926162313920640">commonly available</a>:</p>
+<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote>
+<p>The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I&#8217;m sure the model can deal with a few thousand photos as input as well.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html#comments" thr:count="13" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html/feed/atom/" thr:count="13" />
+			<thr:total>13</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[New Cryptanalytic Results Against ECC]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html" />
+
+		<id>https://www.schneier.com/?p=73172</id>
+		<updated>2026-12-17T19:07:22Z</updated>
+		<published>2026-12-17T12:06:30Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="algorithms" /><category scheme="https://www.schneier.com/" term="cryptanalysis" /><category scheme="https://www.schneier.com/" term="cryptography" />
+		<summary type="html"><![CDATA[<p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
+<p>Thomas Ptacek&#8217;s <a href="https://news.ycombinator.com/item?id=50926820">comments</a>:</p>
+<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated...</p></blockquote>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"><![CDATA[<p>Eike Kiltz, a human cryptographer, just published a <a href="https://hexagonmath.org/pdf/2612.03048v1">new cryptanalytic result</a> against ECC. He improved on <a href="https://hexagonmath.org/pdf/2612.02490v1">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p>
+<p>Thomas Ptacek&#8217;s <a href="https://news.ycombinator.com/item?id=50926820">comments</a>:</p>
+<blockquote><p>If this holds this is a huge result. The constant factor in Zhang&#8217;s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard&#8217;s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we&#8217;d be in &#8220;P-256 and secp256k1 are dead&#8221; terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated.</p>
+<p>Still, a drastic change in the trajectory of this line of attacks, in the span of just 12-24 hours.</p>
+<p>Note that the author of this work and Zhang himself are both academic cryptographer/mathematicians.</p></blockquote>
+<p>Did either of these cryptographers use AI to help them with their research? I actually don&#8217;t care. It&#8217;s a really exciting time in cryptography right now.</p>
+<p>Related: An amusing <a href="https//www.int08h.com/post/p-256-obituary/">obituary</a> for ECC P-256.</p>
+<p>EDITED TO ADD: Zhang used GPT 6.3 Astra.</p>
+<p>More <a href="https://scottaaronson.blog/?p=10496">commentary</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html#comments" thr:count="13" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html/feed/atom/" thr:count="13" />
+			<thr:total>13</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[Hacking the Law]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html" />
+
+		<id>https://www.schneier.com/?p=73156</id>
+		<updated>2026-12-16T12:03:36Z</updated>
+		<published>2026-12-16T12:02:57Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="exploits" /><category scheme="https://www.schneier.com/" term="hacking" /><category scheme="https://www.schneier.com/" term="laws" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="noncomputer hacks" /><category scheme="https://www.schneier.com/" term="vulnerabilities" />
+		<summary type="html"><![CDATA[<p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>
+<p>Someone <a href="https://lexifina.com/blog/searching-the-tax-code-for-loopholes">just</a> <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href="https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods">tax law</a> of 202 countries.</p>
+<p>This is all early days for this sort of thing, but really interesting. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use. I&#8217;m sure this kind of thing is happening in the basements of large investment banks right now...</p>]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html"><![CDATA[<p>In 2021 I first <a href="https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>
+<p>Someone <a href="https://lexifina.com/blog/searching-the-tax-code-for-loopholes">just</a> <a href="https://lexifina.com/blog/formalizing-the-us-tax-code">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href="https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods">tax law</a> of 202 countries.</p>
+<p>This is all early days for this sort of thing, but really interesting. Don&#8217;t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers&#8212;attorneys and accountants&#8212;before use. I&#8217;m sure this kind of thing is happening in the basements of large investment banks right now.</p>
+<p>Separately, <a href="https://archive.codenewsletter.ai/2130939600399106551">someone else</a> formalized the Indian constitution in LEAN.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html#comments" thr:count="12" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html/feed/atom/" thr:count="12" />
+			<thr:total>12</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>Bruce Schneier</name>
+					</author>
+
+		<title type="html"><![CDATA[AI Recovers Typing from Audio]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html" />
+
+		<id>https://www.schneier.com/?p=73153</id>
+		<updated>2026-12-15T12:04:33Z</updated>
+		<published>2026-12-15T12:03:49Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" /><category scheme="https://www.schneier.com/" term="AI" /><category scheme="https://www.schneier.com/" term="computer security" /><category scheme="https://www.schneier.com/" term="LLM" /><category scheme="https://www.schneier.com/" term="passwords" />
+		<summary type="html"><![CDATA[<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&#38;js_challenge=1&#38;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&#38;jsc_orig_r=">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>
+<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html"><![CDATA[<p><a href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&amp;js_challenge=1&amp;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&amp;jsc_orig_r=">Here&#8217;s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p>
+<p>This isn&#8217;t new&#8212;we already know this is possible&#8212;but now it is easy and available to everyone.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html#comments" thr:count="10" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html/feed/atom/" thr:count="10" />
+			<thr:total>10</thr:total>
+			</entry>
+		<entry>
+		<author>
+			<name>B. Schneier</name>
+							<uri>https://www.schneier.com/</uri>
+						</author>
+
+		<title type="html"><![CDATA[Upcoming Speaking Engagements]]></title>
+		<link rel="alternate" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html" />
+
+		<id>https://www.schneier.com/?p=73128</id>
+		<updated>2026-12-14T17:10:06Z</updated>
+		<published>2026-12-14T17:09:37Z</published>
+		<category scheme="https://www.schneier.com/" term="Uncategorized" />
+		<summary type="html"><![CDATA[<p>This is a current list of where and when I am scheduled to speak:</p>
+<ul>
+<li>I’m speaking at <a href="https://capricon.org/">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>
+</ul>
+<p>The list is maintained on <a href="https://www.schneier.com/events/">this page</a>.</p>
+]]></summary>
+
+					<content type="html" xml:base="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html"><![CDATA[<p>This is a current list of where and when I am scheduled to speak:</p>
+<ul>
+<li>I’m speaking at <a href="https://capricon.org/">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li>
+</ul>
+<p>The list is maintained on <a href="https://www.schneier.com/events/">this page</a>.</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html#comments" thr:count="0" />
+			<link rel="replies" type="application/atom+xml" href="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html/feed/atom/" thr:count="0" />
+			<thr:total>0</thr:total>
+			</entry>
+	</feed>
